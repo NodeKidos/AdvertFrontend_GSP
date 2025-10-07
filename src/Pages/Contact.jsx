@@ -31,7 +31,7 @@ const ContactUs = () => {
               <p className="text-yellow-400 text-[10px] sm:text-[12px] mb-3 font-poppin">Say something to start a live chat!</p>
 
               <div className="space-y-6">
-                <h3 className="text-[20px] sm:text-[25px] font-semibold font-carlito text-center mt-5 mb-4">Crawford Convenience Store</h3>
+                <h3 className="text-[20px] sm:text-[25px] font-semibold font-carlito text-center mt-5 mb-4">General store Premier </h3>
                 <div className="flex flex-col items-center mb-2 mt-10">
                   <FaPhoneAlt className="text-yellow-400 text-[20px] sm:text-[24px] mb-2" />
                   <a href="tel:+447713183928">+44 7713 183928</a>
@@ -42,10 +42,10 @@ const ContactUs = () => {
                 </div>
                 <div className="flex flex-col items-center mb-2">
                   <FaMapMarkerAlt className="text-yellow-400 text-[20px] sm:text-[24px] mb-2" />
-                  <span>200 Gloucester Road</span>
+                  <span>29/33 filwood Broadway</span>
                 </div>
-                <p className="flex items-center justify-center mb-2">Bishopston, Bristol</p>
-                <p className="flex items-center justify-center mb-4">BS7 8NU</p>
+                
+                <p className="flex items-center justify-center mb-4">BS41JL</p>
                 <div className="flex justify-center space-x-4 mt-6">
                   <div className='bg-[#262626] rounded-full w-fit h-fit p-2'>
                     <a href="#" className="text-yellow-400 text-xl sm:text-2xl"><TfiTwitterAlt /></a>

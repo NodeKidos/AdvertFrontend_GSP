@@ -22,11 +22,10 @@ export default function Footer() {
                 <div className="flex flex-row md:flex-col items-center md:items-start gap-2 justify-evenly">
                     <img loading="lazy" src={logo} alt="Logo" className="h-24 md:h-26 lg:h-28 object-contain" />
                     <div className="leading-tight text-center md:text-left">
-                        <div className="font-bold font-carlito text-[20px] md:text-[36px]">Crawford Convenience Store</div>
+                        <div className="font-bold font-carlito text-[20px] md:text-[36px]">General store Premier</div>
                         <p className="font-carlito text-[20px] md:text-[36px] text-left ">
-                            200 Gloucester Road<br />
-                            Bishopston, Bristol<br />
-                            BS7 8NU
+                            29/33 filwood Broadway <br />
+                            BS41JL
                         </p>
                     </div>
                 </div>

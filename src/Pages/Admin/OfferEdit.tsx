@@ -78,14 +78,14 @@ export default function EditOffer() {
 
   if (loading) {
     return (
-      <div className="bg-[#F2C744] h-screen flex justify-center items-center">
+      <div className="bg-[#fef400] h-screen flex justify-center items-center">
         <div className="animate-spin rounded-full h-12 w-12 border-t-4 border-black" />
       </div>
     );
   }
 
   return (
-    <div className="bg-[#F2C744] p-2 sm:p-4 h-full md:h-screen flex items-center justify-center w-screen">
+    <div className="bg-[#fef400] p-2 sm:p-4 h-full md:h-screen flex items-center justify-center w-screen">
       <div className="w-full max-w-4xl">
         <div className="relative flex flex-col sm:flex-row justify-between items-start mb-2 sm:mb-4">
           <div>

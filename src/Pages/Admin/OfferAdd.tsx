@@ -61,7 +61,7 @@ export default function AddOffer() {
 
 
   return (
-    <div className="bg-[#F2C744] p-2 sm:p-4 h-full md:h-screen flex md:items-center items-center-safe justify-center">
+    <div className="bg-[#fef400] p-2 sm:p-4 h-full md:h-screen flex md:items-center items-center-safe justify-center">
       <div className="w-full max-w-4xl">
         {/* Logo, Add Offer, and Admin Text at the top */}
         <div className="relative flex flex-col sm:flex-row justify-between items-start mb-2 sm:mb-4">
@@ -202,13 +202,13 @@ export default function AddOffer() {
             <button
               type="button"
               onClick={() => navigate("/admin/offers")}
-              className="px-3 sm:px-5 py-1 sm:py-2 w-full sm:w-[120px] h-8 sm:h-10 rounded-[10px] bg-[#F2C744] border-2 border-black text-black hover:bg-[#FBDF8A]"
+              className="px-3 sm:px-5 py-1 sm:py-2 w-full sm:w-[120px] h-8 sm:h-10 rounded-[10px] bg-[#fef400] border-2 border-black text-black hover:bg-[#FBDF8A]"
             >
               Cancel
             </button>
             <button
               type="submit"
-              className="px-3 sm:px-5 py-1 sm:py-2 w-full sm:w-[120px] h-8 sm:h-10 rounded-[10px] bg-black text-[#F2C744] hover:bg-[#FBDF8A] hover:text-black border-2"
+              className="px-3 sm:px-5 py-1 sm:py-2 w-full sm:w-[120px] h-8 sm:h-10 rounded-[10px] bg-black text-[#fef400] hover:bg-[#FBDF8A] hover:text-black border-2"
             >
               {creating ? 'Saving...' : 'Save'}
             </button>

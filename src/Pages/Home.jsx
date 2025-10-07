@@ -22,9 +22,9 @@ import whoWeAreImage from '../assets/who we are.png';
 export default function Home() {
     const navigate = useNavigate();
     return (
-        <main className="relative font-sans text-black bg-[#F2C744] overflow-hidden min-h-screen">
+        <main className="relative font-sans text-black bg-[#fef400] overflow-hidden min-h-screen">
 
-            <section className="w-full px-4 md:px-0 py-6 md:py-5 bg-[#F2C744]">
+            <section className="w-full px-4 md:px-0 py-6 md:py-5 bg-[#fef400]">
                 {/* Row: Logo + Text + Image */}
                 <div className="flex flex-col md:flex-row pl-2 items-center justify-between gap-6 md:gap-6">
                     <div className='flex flex-col w-screen'>

@@ -19,7 +19,7 @@ export default function Offers() {
 
   if (loading) {
     return (
-      <div className="flex justify-center items-center h-screen bg-[#F2C744]">
+      <div className="flex justify-center items-center h-screen bg-[#fef400]">
         <div className="animate-spin rounded-full h-16 w-16 border-b-4 border-[#482F11]" />
       </div>
     );
@@ -27,7 +27,7 @@ export default function Offers() {
 
   if (offers.length === 0) {
     return (
-      <div className="flex flex-col justify-center items-center h-screen bg-[#F2C744] px-4 text-center">
+      <div className="flex flex-col justify-center items-center h-screen bg-[#fef400] px-4 text-center">
         <img src="/images/no-offers.png" loading="lazy"  alt="No Offers" className="max-w-sm mb-4" />
         <h2 className="text-3xl text-[#482F11] font-bold">No offers available at the moment</h2>
       </div>
@@ -36,7 +36,7 @@ export default function Offers() {
 
   if (isMobile) {
     return (
-      <div className="pb-20 pt-10 bg-[#F2C744]">
+      <div className="pb-20 pt-10 bg-[#fef400]">
         <h1 className='text-[#482F11] p-[18px] text-[40px] text-left font-caprasimo'> Featured Offers</h1>
         <OfferCategoryList categories={categories} />
       </div>
@@ -44,7 +44,7 @@ export default function Offers() {
   }
 
   return (
-    <div className="pb-20 pt-10 bg-[#F2C744]">
+    <div className="pb-20 pt-10 bg-[#fef400]">
       <h1 className='text-[#482F11] sm:text-[40px] md:text-[96px] font-caprasimo'> Featured Offers</h1>
       {categories.map((cat) => (
         <CategorySection

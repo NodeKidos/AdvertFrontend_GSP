@@ -70,7 +70,7 @@ export default function OfferList() {
   };
 
   return (
-    <div className="flex font-sans bg-[#F2C744] min-h-screen w-full">
+    <div className="flex font-sans bg-[#fef400] min-h-screen w-full">
       <Sidebar />
       <main className="flex-1 px-2 sm:px-4 py-2 sm:py-4">
         <h1 className="text-right font-capriola text-lg sm:text-[36px] mb-2 sm:mb-6">Admin</h1>

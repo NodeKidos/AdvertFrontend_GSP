@@ -37,7 +37,7 @@ const Login = () => {
     };
 
     return (
-        <section className="min-w-[320px] w-screen h-screen font-capriola bg-[#F2C744] flex justify-center items-center">
+        <section className="min-w-[320px] w-screen h-screen font-capriola bg-[#fef400] flex justify-center items-center">
             <div className="w-full lg:w-4/5 h-full grid sm:grid-cols-2 divide-black divide-x-2 items-center">
                 <div className="w-full h-1/2 hidden sm:flex items-center justify-center">
                     <img className="w-[100px] sm:w-[220px] lg:w-[320px]" src="/logo.png" alt="logo" />
